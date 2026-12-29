@@ -296,17 +296,132 @@
         margin: 0 10px;
       }
     }
-  </style>
+  
+/* Ritmo vertical e distribuição uniforme */
+.section_gap {
+  padding: 72px 0;
+}
+.section_gap_top {
+  padding-top: 72px;
+}
+.section_gap_bottom {
+  padding-bottom: 72px;
+}
+.home_banner_area .banner_inner {
+  min-height: 540px;
+}
+.about_area {
+  padding: 68px 0;
+}
+.features_area {
+  padding: 68px 0;
+}
+.features_area .feature_item {
+  height: 100%;
+  margin-bottom: 0;
+}
+.testimonial_area {
+  padding: 68px 0 56px;
+}
+.main_title {
+  margin-bottom: 36px;
+}
+.edu-grid .testi_item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px !important;
+  margin-bottom: 0 !important;
+  border-radius: 10px;
+  border: 1px solid #edf0f6;
+  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.04);
+  background: #ffffff;
+}
+.edu-logo-wrap {
+  width: 112px;
+  height: 72px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 8px;
+  background: #f8f9fc;
+  border: 1px solid #eef1f6;
+}
+.edu-logo-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain;
+}
+.edu-grid .testi_item .testi_text {
+  flex: 1;
+  min-width: 0;
+}
+.edu-grid .testi_item .testi_text h4 {
+  margin-bottom: 4px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.cert-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222222;
+  margin: 28px 0 20px;
+  text-align: center;
+}
+.footer_area {
+  padding: 48px 0 36px;
+}
+@media (max-width: 767.98px) {
+  .section_gap,
+  .about_area,
+  .features_area,
+  .testimonial_area {
+    padding: 48px 0;
+  }
+  .edu-grid .testi_item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+}
+/* Acessibilidade WCAG: link pular para conteúdo e contraste */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  background: #4458dc;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 0 0 8px 0;
+  font-weight: 600;
+}
+.skip-link:focus {
+  left: 0;
+}
+p,
+.testi_text p,
+.cert-issuer,
+.cert-date {
+  color: #555555;
+}
+</style>
 </head>
 
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
   <!--================ Start Header Area =================-->
   <header class="header_area">
     <div class="main_menu">
-      <nav class="navbar navbar-expand-lg navbar-light">
+      <nav class="navbar navbar-expand-lg navbar-light" aria-label="Navegação principal">
         <div class="container">
           <!-- Brand and toggle get grouped for better mobile display -->
-          <a class="navbar-brand logo_h" href="index.html"><img src="img/logo.png" alt=""></a>
+          <a class="navbar-brand logo_h" href="index.html"><img src="img/logo.png" alt="Rafael Lisboa"></a>
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
@@ -326,6 +441,7 @@
       </nav>
     </div>
   </header>
+  <main id="conteudo-principal">
   <!--================ End Header Area =================-->
   <!--================ Start Home Banner Area =================-->
   <section class="home_banner_area">
@@ -425,16 +541,20 @@
           </div>
         </div>
       </div>
-      <div class="row">
+      <div class="row edu-grid">
         <div class="col-12 col-md-6 mb-4 d-flex">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
-                <svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="UAM" style="display:block;margin:0 auto;">
-                  <defs><linearGradient id="grad-uam" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4458dc"/><stop offset="100%" stop-color="#854fee"/></linearGradient></defs>
-                  <rect x="0" y="0" width="88" height="88" rx="16" fill="url(#grad-uam)"/>
-                  <text x="44" y="51" text-anchor="middle" fill="#ffffff" font-family="Roboto, sans-serif" font-size="22" font-weight="700" letter-spacing="1">UAM</text>
-                </svg>
+                <div class="edu-logo-wrap mx-auto">
+                  <svg width="108" height="48" viewBox="0 0 120 52" role="img" aria-label="Logo Universidade Anhembi Morumbi">
+                    <path d="M10 38L20 12h6l10 26h-6l-2-6H18l-2 6h-6zm10-11h6l-3-9-3 9z" fill="#007D78"/>
+                    <path d="M36 38V12h6l6 15 6-15h6v26h-5.5V22l-5.5 13h-2l-5.5-13v16H36z" fill="#00A896"/>
+                    <rect x="66" y="14" width="44" height="3.5" rx="1.75" fill="#007D78"/>
+                    <text x="66" y="29" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#005B57">Anhembi</text>
+                    <text x="66" y="41" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#007D78">Morumbi</text>
+                  </svg>
+                </div>
               </div>
               <div class="col-12 col-sm-8">
                 <div class="testi_text">
@@ -450,7 +570,7 @@
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
-                <a href="https://drive.google.com/file/d/1DajExmmqsQ0qyrbw47DfUvAkCYyuK1jB/view?usp=sharing"><img class="img-fluid" src="img/testimonials/t2.png" alt="FATEC Campinas logo" style="max-width:96px;max-height:88px;object-fit:contain;margin:0 auto;"></a>
+                <div class="edu-logo-wrap mx-auto"><a href="https://drive.google.com/file/d/1DajExmmqsQ0qyrbw47DfUvAkCYyuK1jB/view?usp=sharing"><img class="img-fluid" src="img/testimonials/t2.png" alt="FATEC Campinas logo" style="max-width:96px;max-height:88px;object-fit:contain;margin:0 auto;"></a></div>
               </div>
               <div class="col-12 col-sm-8">
                 <div class="testi_text">
@@ -467,11 +587,22 @@
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
-                <svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="IFSP" style="display:block;margin:0 auto;">
-                  <defs><linearGradient id="grad-ifsp" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4458dc"/><stop offset="100%" stop-color="#854fee"/></linearGradient></defs>
-                  <rect x="0" y="0" width="88" height="88" rx="16" fill="url(#grad-ifsp)"/>
-                  <text x="44" y="51" text-anchor="middle" fill="#ffffff" font-family="Roboto, sans-serif" font-size="22" font-weight="700" letter-spacing="1">IFSP</text>
-                </svg>
+                <div class="edu-logo-wrap mx-auto">
+                  <svg width="108" height="52" viewBox="0 0 120 56" role="img" aria-label="Logo IFSP">
+                    <circle cx="14" cy="11" r="5" fill="#CD191E"/>
+                    <rect x="22" y="6" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="35" y="6" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="9" y="19" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="22" y="19" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="9" y="32" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="22" y="32" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="35" y="32" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="9" y="45" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <rect x="22" y="45" width="10" height="10" rx="1.5" fill="#2F9E41"/>
+                    <text x="54" y="35" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#1F2937">IFSP</text>
+                    <text x="55" y="47" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="600" fill="#4B5563">CAMPUS CAMPINAS</text>
+                  </svg>
+                </div>
               </div>
               <div class="col-12 col-sm-8">
                 <div class="testi_text">
@@ -487,11 +618,13 @@
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
-                <svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="ESATEC" style="display:block;margin:0 auto;">
-                  <defs><linearGradient id="grad-esatec" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4458dc"/><stop offset="100%" stop-color="#854fee"/></linearGradient></defs>
-                  <rect x="0" y="0" width="88" height="88" rx="16" fill="url(#grad-esatec)"/>
-                  <text x="44" y="49" text-anchor="middle" fill="#ffffff" font-family="Roboto, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">ESATEC</text>
-                </svg>
+                <div class="edu-logo-wrap mx-auto">
+                  <svg width="108" height="44" viewBox="0 0 120 48" role="img" aria-label="Logo ESATEC Educacional">
+                    <rect x="2" y="8" width="116" height="32" rx="6" fill="#1E3A8A"/>
+                    <rect x="2" y="34" width="116" height="6" rx="3" fill="#0284C7"/>
+                    <text x="60" y="29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">ESATEC</text>
+                  </svg>
+                </div>
               </div>
               <div class="col-12 col-sm-8">
                 <div class="testi_text">
@@ -507,11 +640,12 @@
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
-                <svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="SENAI" style="display:block;margin:0 auto;">
-                  <defs><linearGradient id="grad-senai" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4458dc"/><stop offset="100%" stop-color="#854fee"/></linearGradient></defs>
-                  <rect x="0" y="0" width="88" height="88" rx="16" fill="url(#grad-senai)"/>
-                  <text x="44" y="49" text-anchor="middle" fill="#ffffff" font-family="Roboto, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">SENAI</text>
-                </svg>
+                <div class="edu-logo-wrap mx-auto">
+                  <svg width="108" height="44" viewBox="0 0 120 48" role="img" aria-label="Logo SENAI">
+                    <rect x="2" y="8" width="116" height="32" rx="2" fill="#E30613"/>
+                    <text x="60" y="32" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" font-style="italic" letter-spacing="2" fill="#FFFFFF">SENAI</text>
+                  </svg>
+                </div>
               </div>
               <div class="col-12 col-sm-8">
                 <div class="testi_text">
@@ -527,7 +661,7 @@
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
-                <a href="https://drive.google.com/file/d/1eWUSXsYJK7jITWHnZI8mr9Lgdip4yEKY/view?usp=sharing"><img class="img-fluid" src="img/testimonials/t1.png" alt="TOEFL logo" style="max-width:96px;max-height:88px;object-fit:contain;margin:0 auto;"></a>
+                <div class="edu-logo-wrap mx-auto"><a href="https://drive.google.com/file/d/1eWUSXsYJK7jITWHnZI8mr9Lgdip4yEKY/view?usp=sharing"><img class="img-fluid" src="img/testimonials/t1.png" alt="TOEFL logo" style="max-width:96px;max-height:88px;object-fit:contain;margin:0 auto;"></a></div>
               </div>
               <div class="col-12 col-sm-8">
                 <div class="testi_text">
@@ -541,7 +675,8 @@
       </div>
       <div class="row justify-content-start">
         <div class="col-12">
-          <div class="owl-carousel owl-theme cert-carousel">
+          <h3 class="cert-section-title">Certificações e Badges</h3>
+        <div class="owl-carousel owl-theme cert-carousel">
             <div class="item">
               <div class="cert-card">
                 <img class="cert-badge-img" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner">
@@ -802,6 +937,7 @@
   </div>
   <!--================ End Testimonial Area =================-->
   <!--================Footer Area =================-->
+  </main>
   <footer class="footer_area">
     <div class="container">
       <div class="row justify-content-center">
@@ -813,11 +949,11 @@
               <h4>Redes Sociais</h4>
             </div>
             <div class="footer_social">
-              <a href="https://www.fb.com/raflisboa"><i class="fa fa-facebook"></i></a>
-              <a href="https://www.twitter.com/raf_lisboa"><i class="fa fa-twitter"></i></a>
-              <a href="https://www.linkedin.com/in/raflisboa/"><i class="fa fa-linkedin"></i></a>
-              <a href="https://github.com/raflisboa"><i class="fa fa-github"></i></a>
-              <a href="https://dev.to/raflisboa">
+              <a href="https://www.fb.com/raflisboa" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+              <a href="https://www.twitter.com/raf_lisboa" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                  <a href="https://www.linkedin.com/in/raflisboa/" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                  <a href="https://github.com/raflisboa" aria-label="GitHub"><i class="fa fa-github"></i></a>
+                  <a href="https://dev.to/raflisboa" aria-label="DEV Profile">
                 <img src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" alt="Rafael Lisboa's DEV Profile" height="30" width="30"> </a>
             </div>
           </div>

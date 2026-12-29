@@ -49,6 +49,102 @@
       border-radius: 6px;
     }
 
+    .cert-carousel .cert-card {
+      background: #fff;
+      border: 1px solid #e9edf3;
+      border-radius: 8px;
+      padding: 20px 16px;
+      text-align: center;
+      height: 100%;
+      min-height: 290px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .cert-carousel .cert-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(68, 88, 220, 0.12);
+    }
+    .cert-carousel .cert-badge-img {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      margin: 0 auto 12px;
+    }
+    .cert-carousel .cert-monogram {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      background: linear-gradient(90deg, #4458dc 0%, #854fee 100%);
+      color: #fff;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.5px;
+    }
+    .cert-carousel .cert-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #222222;
+      margin: 0 0 6px;
+      line-height: 1.35;
+    }
+    .cert-carousel .cert-issuer {
+      font-size: 12px;
+      color: #777777;
+      margin: 0 0 6px;
+    }
+    .cert-carousel .cert-date {
+      font-size: 11px;
+      color: #555555;
+      margin: 0 0 10px;
+    }
+    .cert-carousel .cert-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: #4458dc;
+      text-decoration: none;
+    }
+    .cert-carousel .cert-link:hover {
+      color: #854fee;
+      text-decoration: underline;
+    }
+    .cert-carousel .owl-nav {
+      text-align: center;
+      margin-top: 12px;
+    }
+    .cert-carousel .owl-nav button {
+      background: #f3f5fa !important;
+      color: #4458dc !important;
+      border-radius: 50%;
+      width: 34px;
+      height: 34px;
+      margin: 0 6px;
+      font-size: 18px !important;
+      line-height: 1 !important;
+    }
+    .cert-carousel .owl-dots {
+      text-align: center;
+      margin-top: 10px;
+    }
+    .cert-carousel .owl-dot span {
+      width: 8px;
+      height: 8px;
+      margin: 0 4px;
+      background: #d0d7e2;
+      display: inline-block;
+      border-radius: 50%;
+    }
+    .cert-carousel .owl-dot.active span {
+      background: #4458dc;
+    }
+
     @media (min-width: 992px) {
       .home_banner_area .banner_inner .home_right_img,
       .home_banner_area .banner_inner .home_right_img img {
@@ -263,10 +359,214 @@
       </div>
       <div class="row justify-content-start">
         <div class="col-12">
-          <div class="main_title text-left">
-            <p>
-              Outras certificações ativas e históricas: Huawei ICT Academy (Arquiteto de Soluções em Nuvem, 40h), AWS Certified Cloud Practitioner (válida até mar. 2028), Microsoft (SC-900, AZ-900, DP-900 e AI-900), Cisco Networking Academy, Google Cloud, IBM / Coursera, Packt, MBA USP/Esalq, Fortinet (exp. ago. 2025) e CertiProf LGPDF™ (exp. ago. 2024).
-            </p>
+          <div class="owl-carousel owl-theme cert-carousel">
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner">
+                <h5 class="cert-title">AWS Certified Cloud Practitioner</h5>
+                <p class="cert-issuer">AWS</p>
+                <p class="cert-date">Expira em mar. 2028</p>
+                <a class="cert-link" href="https://www.credly.com/badges/a4b551bc-dab0-46fb-9bd1-e7e9e368e080" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" alt="AWS Cloud Quest: Cloud Practitioner - Training Badge">
+                <h5 class="cert-title">AWS Cloud Quest: Cloud Practitioner - Training Badge</h5>
+                <p class="cert-issuer">AWS</p>
+                <p class="cert-date">Emitida em mar. 2025</p>
+                <a class="cert-link" href="https://www.credly.com/badges/394ca4e2-d226-481c-be05-6339732139af" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/fc1352af-87fa-4947-ba54-398a0e63322e/security-compliance-and-identity-fundamentals-600x600.png" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)">
+                <h5 class="cert-title">Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</h5>
+                <p class="cert-issuer">Microsoft</p>
+                <p class="cert-date">Emitida em abr. 2023</p>
+                <a class="cert-link" href="https://www.credly.com/badges/696083d7-533e-455e-a828-86e6469bf218" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png" alt="Microsoft Certified: Azure Fundamentals (AZ-900)">
+                <h5 class="cert-title">Microsoft Certified: Azure Fundamentals (AZ-900)</h5>
+                <p class="cert-issuer">Microsoft</p>
+                <p class="cert-date">Emitida em nov. 2022</p>
+                <a class="cert-link" href="https://www.credly.com/badges/d1c33aee-ca5e-4198-ae5d-e2d95772ea97" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" alt="Microsoft Certified: Azure Data Fundamentals (DP-900)">
+                <h5 class="cert-title">Microsoft Certified: Azure Data Fundamentals (DP-900)</h5>
+                <p class="cert-issuer">Microsoft</p>
+                <p class="cert-date">Emitida em fev. 2023</p>
+                <a class="cert-link" href="https://www.credly.com/badges/08d8caf9-20da-41d4-9876-ba223f26349d" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/4136ced8-75d5-4afb-8677-40b6236e2672/azure-ai-fundamentals-600x600.png" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)">
+                <h5 class="cert-title">Microsoft Certified: Azure AI Fundamentals (AI-900)</h5>
+                <p class="cert-issuer">Microsoft</p>
+                <p class="cert-date">Emitida em mar. 2023</p>
+                <a class="cert-link" href="https://www.credly.com/badges/f663ec22-927c-40a5-9796-e70c5dc35e8a" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/082c8d0c-5232-4597-b6c4-6bebcc4f3046/blob" alt="AI Skills Fest 2026">
+                <h5 class="cert-title">AI Skills Fest 2026</h5>
+                <p class="cert-issuer">Microsoft</p>
+                <p class="cert-date">Emitida em jun. 2026</p>
+                <a class="cert-link" href="https://www.credly.com/badges/28a961e4-6ec4-45bd-9228-67f33ecb4700" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" alt="Network Defense">
+                <h5 class="cert-title">Network Defense</h5>
+                <p class="cert-issuer">Cisco</p>
+                <p class="cert-date">Emitida em abr. 2025</p>
+                <a class="cert-link" href="https://www.credly.com/badges/9088b3e0-46a9-4621-95af-bdd0bc25e3bf" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" alt="Endpoint Security">
+                <h5 class="cert-title">Endpoint Security</h5>
+                <p class="cert-issuer">Cisco</p>
+                <p class="cert-date">Emitida em set. 2024</p>
+                <a class="cert-link" href="https://www.credly.com/badges/3b782711-af92-4d62-ac51-a13de08d3dd9" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/CyberEssentials.png" alt="Cybersecurity Essentials">
+                <h5 class="cert-title">Cybersecurity Essentials</h5>
+                <p class="cert-issuer">Cisco</p>
+                <p class="cert-date">Emitida em set. 2023</p>
+                <a class="cert-link" href="https://www.credly.com/badges/8cc3ff3e-9e98-4fb7-977b-c96773d1dc2c" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/04d68dfe-1cdb-4083-8216-969f078f816a/image.png" alt="Continuous Integration &amp; Continuous Delivery (CI/CD)">
+                <h5 class="cert-title">Continuous Integration &amp; Continuous Delivery (CI/CD)</h5>
+                <p class="cert-issuer">IBM / Coursera</p>
+                <p class="cert-date">Emitida em ago. 2026</p>
+                <a class="cert-link" href="https://www.credly.com/badges/e73b4e69-057b-4f9b-98b5-4758e035625f" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/48847c2a-7b9a-4044-b13d-bb175649904b/image.png" alt="DevOps Essentials">
+                <h5 class="cert-title">DevOps Essentials</h5>
+                <p class="cert-issuer">IBM / Coursera</p>
+                <p class="cert-date">Emitida em dez. 2024</p>
+                <a class="cert-link" href="https://www.credly.com/badges/d166b471-5d49-4aa3-9948-5e016f02c43d" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/22a0ece5-ff05-4594-8320-25e55e9ae203/image.png" alt="Fortinet Certified Fundamentals Cybersecurity">
+                <h5 class="cert-title">Fortinet Certified Fundamentals Cybersecurity</h5>
+                <p class="cert-issuer">Fortinet</p>
+                <p class="cert-date">Expirada em ago. 2025</p>
+                <a class="cert-link" href="https://www.credly.com/badges/8899bf67-ef06-40c5-be96-490b2be5f8da" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <img class="cert-badge-img" src="https://images.credly.com/images/0a049d61-a91f-46bd-9931-e1153a6ee518/blob" alt="Fundamentos Na Lei Geral De Proteção De Dados - LGPDF™">
+                <h5 class="cert-title">Fundamentos Na Lei Geral De Proteção De Dados - LGPDF™</h5>
+                <p class="cert-issuer">CertiProf</p>
+                <p class="cert-date">Expirada em ago. 2024</p>
+                <a class="cert-link" href="https://www.credly.com/badges/9366ef1d-d909-4b4c-bd63-39391fa14cfa" target="_blank" rel="noopener noreferrer">Ver no Credly</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">HW</div>
+                <h5 class="cert-title">Arquiteto de Soluções em Nuvem</h5>
+                <p class="cert-issuer">Huawei ICT Academy / IFSP</p>
+                <p class="cert-date">Jul. 2025 · 40h · cred. 2ccb58b</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">GC</div>
+                <h5 class="cert-title">Perform Foundational Infrastructure Tasks in Google Cloud</h5>
+                <p class="cert-issuer">Google Cloud</p>
+                <p class="cert-date">Fev. 2023</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">PK</div>
+                <h5 class="cert-title">Physical Red Teaming</h5>
+                <p class="cert-issuer">Packt</p>
+                <p class="cert-date">Nov. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">USP</div>
+                <h5 class="cert-title">Cibersegurança: Segurança da Informação e Ataques Cibernéticos</h5>
+                <p class="cert-issuer">MBA USP/Esalq</p>
+                <p class="cert-date">Ago. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">G</div>
+                <h5 class="cert-title">Foundations of Cybersecurity</h5>
+                <p class="cert-issuer">Google / Coursera</p>
+                <p class="cert-date">Jul. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">G</div>
+                <h5 class="cert-title">Connect and Protect: Networks and Network Security</h5>
+                <p class="cert-issuer">Google / Coursera</p>
+                <p class="cert-date">Jul. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">C</div>
+                <h5 class="cert-title">Navega Seguro</h5>
+                <p class="cert-issuer">Coursera</p>
+                <p class="cert-date">Jul. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">G</div>
+                <h5 class="cert-title">Play It Safe: Manage Security Risks</h5>
+                <p class="cert-issuer">Google / Coursera</p>
+                <p class="cert-date">Jun. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
+            <div class="item">
+              <div class="cert-card">
+                <div class="cert-monogram">G</div>
+                <h5 class="cert-title">Assets, Threats, and Vulnerabilities</h5>
+                <p class="cert-issuer">Google / Coursera</p>
+                <p class="cert-date">Jun. 2026</p>
+                <span class="cert-link">LinkedIn</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -327,6 +627,28 @@
   <script src="js/theme.js"></script>
   <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
   <script src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
+  <script>
+    $(document).ready(function () {
+      if ($('.cert-carousel').length && $.fn.owlCarousel) {
+        $('.cert-carousel').owlCarousel({
+          loop: true,
+          margin: 16,
+          nav: true,
+          dots: true,
+          autoplay: true,
+          autoplayTimeout: 4500,
+          autoplayHoverPause: true,
+          navText: ['‹', '›'],
+          responsive: {
+            0: { items: 1 },
+            576: { items: 2 },
+            992: { items: 3 },
+            1200: { items: 4 }
+          }
+        });
+      }
+    });
+  </script>
 </body>
 
 </html>

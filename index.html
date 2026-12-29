@@ -49,6 +49,15 @@
       border-radius: 6px;
     }
 
+    @media (min-width: 992px) {
+      .home_banner_area .banner_inner .home_right_img,
+      .home_banner_area .banner_inner .home_right_img img {
+        display: block !important;
+        max-width: 100%;
+        height: auto;
+      }
+    }
+
     @media (max-width: 991px) {
       .home_banner_area .banner_inner {
         padding: 90px 0 48px;
@@ -116,7 +125,11 @@
           <!-- Collect the nav links, forms, and other content for toggling -->
           <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
             <ul class="nav navbar-nav menu_nav justify-content-end">
-              <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item active"><a class="nav-link" href="index.html">Início</a></li>
+              <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+              <li class="nav-item"><a class="nav-link" href="#atuacao">Atuação</a></li>
+              <li class="nav-item"><a class="nav-link" href="blog/index.html">Blog</a></li>
+              <li class="nav-item"><a class="nav-link" href="https://raflisboa.github.io/cv/">Currículo</a></li>
             </ul>
           </div>
         </div>
@@ -132,14 +145,14 @@
           <div class="col-12 col-lg-7">
             <div class="banner_content">
               <h1 class="text-center">Rafael Lisboa</h1>
-              <h3 class="text-center">Analista de Sistemas | Desenvolvimento e Testes de Software<br>Tecnologia da Informação | Eletrônica</h3>
+              <h3 class="text-center">Analista de Projetos · DevSecOps e Segurança da Informação</h3>
               <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
-                <a class="btn btn-primary" href="mailto:rafael.lisboa0@gmail.com"><span>Meu Contato</span></a>
+                <a class="btn btn-primary" href="mailto:rafael.lisboa0@gmail.com"><span>Contato</span></a>
                 <a class="btn btn-secondary" href="https://raflisboa.github.io/cv/"><span>Currículo</span></a>
               </div>
             </div>
           </div>
-          <div class="col-12 col-lg-5 home_right_img">
+          <div class="col-12 col-lg-5 home_right_img d-none d-lg-block">
             <img class="img-fluid" src="img/banner/home-right.png" alt="Rafael Lisboa sitting in front of a desk with a computer">
           </div>
         </div>
@@ -148,19 +161,17 @@
   </section>
   <!--================ End Home Banner Area =================-->
   <!--================ Start About Us Area =================-->
-  <section class="about_area section_gap_bottom">
+  <section id="sobre" class="about_area section_gap_bottom">
     <div class="container text-left">
       <div class="row justify-content-start align-items-start">
         <div class="col-12">
           <div class="main_title text-left">
-            <h2> Uma Breve Introdução sobre mim </h2>
+            <h2>Sobre mim</h2>
             <p>
-              Analista de Sistemas e Desenvolvedor.<br> Técnico em Eletrônica com mais de 15 anos de experiência no segmento industrial - eletrônico.<br> Graduado em Gestão de Tecnologia da Informação pela FATEC - Campus Campinas - SP.
+              Sou Rafael Lisboa, profissional de Tecnologia da Informação com origem na eletrônica industrial. Hoje trabalho como Analista de Projetos na Facti, cuidando da estabilidade, da automação e da segurança de ambientes virtualizados de homologação, testes e produção, tanto em servidores Linux quanto Windows.
             </p>
             <p>
-              Linguagens de Programação:<br> Experiência profissional com desenvolvimento em C#, VBA - MS Excel, Batch Script, Shell Script. <br> Conhecimentos em Python (Data Mining com K-Means e WordCloud). Back-End (NodeJS), FrontEnd (HTML5, CSS, JavaScript).
-              PHP, SQL, MongoDB.<br> Especialista em análise e reparo de circuitos eletrônicos.<br> Sólidos conhecimentos em: Sistema de Gestão de Qualidade, Documentação de Processos. <br> Experiência em Treinamento de Equipes Técnicas, Gerenciamento de
-              Pessoas e Recursos.
+              Sou formado em Gestão da Tecnologia da Informação pela Fatec Campinas (2019), cursei Análise e Desenvolvimento de Sistemas no IFSP até junho de 2016 e, no momento, faço a pós-graduação Lato Sensu em Segurança da Informação na Universidade Anhembi Morumbi.
             </p>
           </div>
         </div>
@@ -169,14 +180,14 @@
   </section>
   <!--================ End About Us Area =================-->
   <!--================ Start Features Area =================-->
-  <section class="features_area">
+  <section id="atuacao" class="features_area">
     <div class="container">
       <div class="row justify-content-start">
         <div class="col-12 col-lg-8 text-left">
           <div class="main_title text-left">
-            <h2>Serviços Oferecidos </h2>
+            <h2>O que eu faço</h2>
             <p>
-              Um resumo das minhas habilidades e do que posso lhe oferecer!
+              Resumo das frentes em que atuo hoje e da base técnica acumulada antes de migrar para DevSecOps.
             </p>
           </div>
         </div>
@@ -185,29 +196,29 @@
         <div class="col-12 col-lg-3 col-md-6">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s1.png" alt="">
-            <h4>Análise de Circuitos Eletrônicos</h4>
-            <p>Debug, Reparo, Análise, Conserto de Placas Eletrônicas.</p>
+            <h4>DevSecOps e CI/CD</h4>
+            <p>Pipelines com GitLab Runner, automação de rotinas de qualidade de código e testes, e atualização de versões em produção, homologação e testes.</p>
           </div>
         </div>
         <div class="col-12 col-lg-3 col-md-6">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s2.png" alt="">
-            <h4>Criação De Sites</h4>
-            <p>Desenvolvimento, formatação e publicação de Sites Pessoais (como esse!).</p>
+            <h4>Segurança e Hardening</h4>
+            <p>Análise estática com SonarQube, varredura contínua e gestão de vulnerabilidades (Nuclei e DefectDojo), segredos e TLS (Vault, Consul e Let's Encrypt) e pentest gray box em ambientes internos.</p>
           </div>
         </div>
         <div class="col-12 col-lg-3 col-md-6">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s3.png" alt="">
-            <h4>Codificação em Geral</h4>
-            <p>C#, VBA, Web Development. Seu projeto saindo do papel!</p>
+            <h4>Infraestrutura e Backups</h4>
+            <p>Sustentação de servidores Linux, Windows e Docker, backups com testes mensais de restauração, observabilidade (Prometheus, Grafana, Alertmanager e Uptime Kuma) e bancos de dados como MongoDB.</p>
           </div>
         </div>
         <div class="col-12 col-lg-3 col-md-6">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s4.png" alt="">
-            <h4>Consultoria em TI</h4>
-            <p>Quer saber qual a melhor ferramenta para seu negócio? Qual o melhor equipamento para sua necessidade? Ofereço essas e outras respostas.</p>
+            <h4>Desenvolvimento e Eletrônica</h4>
+            <p>Base anterior em JavaScript, Next.js, Node.js, MongoDB e Playwright, além de 13 anos na Foxconn com homologação de hardware/software, firmware, RMA e análise de placas-mãe.</p>
           </div>
         </div>
       </div>
@@ -220,7 +231,7 @@
       <div class="row justify-content-start">
         <div class="col-12 col-lg-8 text-left">
           <div class="main_title text-left">
-            <h2>Certificações & <br>Trabalhos Acadêmicos</h2>
+            <h2>Formação e Certificações</h2>
           </div>
         </div>
       </div>
@@ -232,8 +243,7 @@
           <div class="col-12 col-lg-8">
             <div class="testi_text">
               <h4>TOEFL ITP</h4>
-              <p>Nível B1 no Quadro Comum Europeu de Referência para Línguas<br>
-              </p>
+              <p>Inglês intermediário — B1</p>
             </div>
           </div>
         </div>
@@ -245,9 +255,18 @@
           </div>
           <div class="col-12 col-lg-8">
             <div class="testi_text">
-              <h4>FATEC - Campus Campinas</h4>
-              <p>Gestão de Tecnologia da Informação (2019) - Trabalho de Conclusão de Curso</p>
+              <h4>Fatec Campinas</h4>
+              <p>Gestão da Tecnologia da Informação, 2019 — TCC <em>"Crowdfunding x Jogos Eletrônicos: uma análise do financiamento coletivo como alternativa econômica para os games no Brasil."</em></p>
             </div>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-start">
+        <div class="col-12">
+          <div class="main_title text-left">
+            <p>
+              Outras certificações ativas e históricas: Huawei ICT Academy (Arquiteto de Soluções em Nuvem, 40h), AWS Certified Cloud Practitioner (válida até mar. 2028), Microsoft (SC-900, AZ-900, DP-900 e AI-900), Cisco Networking Academy, Google Cloud, IBM / Coursera, Packt, MBA USP/Esalq, Fortinet (exp. ago. 2025) e CertiProf LGPDF™ (exp. ago. 2024).
+            </p>
           </div>
         </div>
       </div>

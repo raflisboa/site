@@ -410,6 +410,137 @@ p,
 .cert-date {
   color: #555555;
 }
+/* Carrossel da secao Na pratica */
+.features-carousel {
+  position: relative;
+  padding: 0 52px;
+}
+.features-carousel .item {
+  height: 100%;
+  display: flex;
+}
+.features-carousel .feature_item {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.features-carousel .feature_item img {
+  width: auto !important;
+  height: 64px !important;
+  object-fit: contain;
+  margin: 0 auto 25px;
+  display: block;
+}
+.features-carousel .owl-stage {
+  display: flex;
+}
+.features-carousel .owl-item {
+  display: flex;
+}
+.features-carousel .owl-nav {
+  position: static;
+  margin: 0;
+  pointer-events: none;
+}
+.features-carousel .owl-nav .owl-prev,
+.features-carousel .owl-nav .owl-next {
+  position: absolute;
+  top: 44%;
+  transform: translateY(-50%);
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  background: #ffffff !important;
+  color: #4458dc !important;
+  border: 1px solid #dce3ef !important;
+  box-shadow: 0 4px 14px rgba(34, 34, 34, 0.08);
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  margin: 0 !important;
+  outline: none !important;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: all 0.2s ease;
+}
+.features-carousel .owl-nav .owl-prev {
+  left: 0;
+}
+.features-carousel .owl-nav .owl-next {
+  right: 0;
+}
+.features-carousel .owl-nav .owl-prev:hover,
+.features-carousel .owl-nav .owl-next:hover {
+  background: linear-gradient(90deg, #4458dc 0%, #854fee 100%) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+  box-shadow: 0 6px 18px rgba(68, 88, 220, 0.28);
+}
+.features-carousel .owl-nav .owl-prev svg,
+.features-carousel .owl-nav .owl-next svg {
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px;
+  min-height: 18px;
+  display: block;
+}
+.features-carousel .owl-dots {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px !important;
+  text-align: center;
+}
+.features-carousel .owl-dots .owl-dot {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 3px !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer;
+}
+.features-carousel .owl-dots .owl-dot span {
+  width: 8px !important;
+  height: 8px !important;
+  margin: 0 !important;
+  border-radius: 999px !important;
+  background: #d0d7e2 !important;
+  display: block !important;
+  transition: all 0.25s ease;
+}
+.features-carousel .owl-dots .owl-dot.active span {
+  width: 22px !important;
+  background: linear-gradient(90deg, #4458dc 0%, #854fee 100%) !important;
+}
+@media (max-width: 575.98px) {
+  .features-carousel {
+    padding: 0;
+  }
+  .features-carousel .owl-nav {
+    display: flex !important;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .features-carousel .owl-nav .owl-prev,
+  .features-carousel .owl-nav .owl-next {
+    position: static;
+    transform: none;
+  }
+}
 </style>
 </head>
 
@@ -498,33 +629,40 @@ p,
           </div>
         </div>
       </div>
-      <div class="row feature_inner">
-        <div class="col-12 col-lg-3 col-md-6">
+      <div class="owl-carousel owl-theme features-carousel">
+        <div class="item">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s1.png" alt="">
             <h4>Automação e CI/CD</h4>
             <p>Pipelines com GitLab Runner para checagens automáticas de código, testes, deploy e atualização de versão de aplicações de software nos ambientes de testes, homologação e produção.</p>
           </div>
         </div>
-        <div class="col-12 col-lg-3 col-md-6">
+        <div class="item">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s2.png" alt="">
             <h4>Segurança aplicada</h4>
             <p>Uso de ferramentas como SonarQube para análise estática e qualidade de código, Nuclei para varredura automatizada de vulnerabilidades e DefectDojo para centralizar e acompanhar correções. Também atuo com Vault e Consul na gestão de segredos e configurações, Let's Encrypt para automação de certificados TLS e testes de invasão gray box em ambientes internos.</p>
           </div>
         </div>
-        <div class="col-12 col-lg-3 col-md-6">
+        <div class="item">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s3.png" alt="">
             <h4>Infraestrutura, SRE e Observabilidade</h4>
             <p>Administração de Linux, Windows e Docker, rotina de backups com testes mensais de recuperação, observabilidade (Prometheus, Grafana, Alertmanager e Uptime Kuma) e MongoDB.</p>
           </div>
         </div>
-        <div class="col-12 col-lg-3 col-md-6">
+        <div class="item">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s4.png" alt="">
             <h4>Desenvolvimento Frontend e Cultura Maker</h4>
             <p>Experiência prévia em Desenvolvimento Frontend (JavaScript, Next.js, Node.js, MongoDB e Playwright), somada a 13 anos de experiência com Eletrônica e Engenharia de Testes (homologação de hardware via testes em jigs, desenvolvimento de software embarcado, testes e desenvolvimento de firmware, análise de placas-mãe de computador, projetos de IoT e eletrônica em geral).</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="feature_item">
+            <img src="https://cdn-icons-png.flaticon.com/512/13334/13334820.png" alt="Ícone de educação" style="width: 64px; height: 64px; object-fit: contain; margin: 0 auto 25px; display: block;" loading="lazy">
+            <h4>Instrutoria e Apoio Pedagógico</h4>
+            <p>Atuação como Instrutor de Formação Profissional no SENAI (2022–2024) em cursos de TI com foco em Computação em Nuvem — mais de 100 alunos e 10 turmas em 2023 (comprovado via Credly/Skillable) —, somada ao apoio pedagógico e técnico em cursos a distância na Facti e ao treinamento de técnicos e usuários na Foxconn.</p>
           </div>
         </div>
       </div>
@@ -963,6 +1101,28 @@ p,
   <script src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
   <script>
     $(document).ready(function () {
+      if ($('.features-carousel').length && $.fn.owlCarousel) {
+        $('.features-carousel').owlCarousel({
+          loop: true,
+          margin: 20,
+          nav: true,
+          dots: true,
+          slideBy: 1,
+          autoplay: true,
+          autoplayTimeout: 5500,
+          autoplayHoverPause: true,
+          navText: [
+            '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>',
+            '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>'
+          ],
+          responsive: {
+            0: { items: 1 },
+            576: { items: 2 },
+            992: { items: 3 },
+            1200: { items: 4 }
+          }
+        });
+      }
       if ($('.cert-carousel').length && $.fn.owlCarousel) {
         $('.cert-carousel').owlCarousel({
           loop: true,

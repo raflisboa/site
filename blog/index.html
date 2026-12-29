@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <link rel="icon" href="../img/favicon.png" type="image/png" />
+  <title>Blog — Rafael Lisboa</title>
+  <link rel="stylesheet" href="../css/bootstrap.css" />
+  <link rel="stylesheet" href="../vendors/linericon/style.css" />
+  <link rel="stylesheet" href="../css/font-awesome.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    html, body { overflow-x: hidden; }
+    .blog_header_spacer { padding-top: 110px; padding-bottom: 36px; }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .filter-btn {
+      padding: 6px 16px;
+      border-radius: 5px;
+      border: 1px solid #d9dce8;
+      background: #fff;
+      color: #222;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: linear-gradient(to right, #4458dc 0%, #854fee 100%);
+      border-color: transparent;
+      color: #fff;
+    }
+    .post_card {
+      background: #f9f9fd;
+      border-radius: 6px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      border: 1px solid #eceef6;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    .post_card:hover { box-shadow: 0 12px 28px rgba(77, 87, 222, 0.10); transform: translateY(-2px); }
+    .post_card h4 { margin-bottom: 6px; color: #000; }
+    .post_meta { font-size: 13px; color: #777; margin-bottom: 12px; }
+    .post_card ul { padding-left: 1.2rem; margin-bottom: 12px; }
+    .post_card li { margin-bottom: 4px; color: #555; }
+    .post_tag {
+      display: inline-block;
+      padding: 2px 10px;
+      margin: 0 6px 6px 0;
+      font-size: 12px;
+      border-radius: 4px;
+      background: #eef0fb;
+      color: #4458dc;
+    }
+    @media (max-width: 767px) {
+      .blog_header_spacer { padding-top: 88px; }
+      .post_card { padding: 18px; }
+      .footer_area { padding: 56px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header_area">
+    <div class="main_menu">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+          <a class="navbar-brand logo_h" href="../index.html"><img src="../img/logo.png" alt="Rafael Lisboa" /></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Abrir navegação">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
+            <ul class="nav navbar-nav menu_nav justify-content-end">
+              <li class="nav-item"><a class="nav-link" href="../index.html">Início</a></li>
+              <li class="nav-item"><a class="nav-link" href="../index.html#sobre">Sobre</a></li>
+              <li class="nav-item"><a class="nav-link" href="../index.html#atuacao">Atuação</a></li>
+              <li class="nav-item active"><a class="nav-link" href="index.html">Blog</a></li>
+              <li class="nav-item"><a class="nav-link" href="https://raflisboa.github.io/cv/">Currículo</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="blog_header_spacer">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <div class="main_title text-left">
+            <h2>Blog &amp; Notas Técnicas</h2>
+            <p>Artigos planejados e notas práticas baseados em experiência real, sempre com dados e sistemas anonimizados.</p>
+          </div>
+          <div class="filter-group" aria-label="Filtrar por tema">
+            <button class="filter-btn active" data-tag="all">Todos</button>
+            <button class="filter-btn" data-tag="DevSecOps">DevSecOps</button>
+            <button class="filter-btn" data-tag="Segurança">Segurança</button>
+            <button class="filter-btn" data-tag="MongoDB">MongoDB</button>
+            <button class="filter-btn" data-tag="Observabilidade">Observabilidade</button>
+            <button class="filter-btn" data-tag="Automação">Automação</button>
+            <button class="filter-btn" data-tag="Backups">Backups</button>
+          </div>
+
+          <article class="post_card" data-tags="MongoDB Segurança Infraestrutura">
+            <h4>Migração para cluster MongoDB 8 (3 nós) com TLS e TDE em janela curta</h4>
+            <div class="post_meta">Pauta planejada · Leitura estimada: 7 min</div>
+            <p>Como planejei a migração de um banco em produção para um replica set de três nós com criptografia em trânsito (TLS) e em repouso (TDE), reduzindo o tempo de indisponibilidade.</p>
+            <ul>
+              <li>Pré-requisitos, versionamento e validação de certificados TLS.</li>
+              <li>Estratégia de rollback ensaiado e critérios objetivos para abortar.</li>
+              <li>Checagens pós-cutover e monitoramento de replicação.</li>
+            </ul>
+            <div><span class="post_tag">MongoDB</span><span class="post_tag">Segurança</span><span class="post_tag">Infraestrutura</span></div>
+          </article>
+
+          <article class="post_card" data-tags="Automação Infraestrutura Segurança">
+            <h4>Substituindo planilhas por um inventário operacional interno</h4>
+            <div class="post_meta">Pauta planejada · Leitura estimada: 6 min</div>
+            <p>Estrutura prática para acompanhar servidores, serviços, contêineres, versões próximas do fim de suporte (EOL), alertas de CVE, vencimento de certificados TLS e onboarding técnico.</p>
+            <ul>
+              <li>Gargalos comuns de planilhas manuais em ambientes com vários hosts.</li>
+              <li>Modelo mínimo para rastrear serviços, responsáveis e dependências.</li>
+              <li>Alertas antecipados para certificados e pacotes desatualizados.</li>
+            </ul>
+            <div><span class="post_tag">Automação</span><span class="post_tag">Infraestrutura</span><span class="post_tag">Segurança</span></div>
+          </article>
+
+          <article class="post_card" data-tags="DevSecOps Segurança Observabilidade">
+            <h4>Pipeline DevSecOps na prática: Nuclei, SonarQube, DefectDojo e pentest gray box</h4>
+            <div class="post_meta">Pauta planejada · Leitura estimada: 8 min</div>
+            <p>Integração de análise estática, varredura contínua, centralização de vulnerabilidades e testes gray box em ambientes internos sem travar entregas.</p>
+            <ul>
+              <li>O que bloqueia no CI e o que roda de forma contínua/agendada.</li>
+              <li>Triagem de achados no DefectDojo para reduzir duplicatas.</li>
+              <li>Acompanhamento de métricas no Grafana.</li>
+            </ul>
+            <div><span class="post_tag">DevSecOps</span><span class="post_tag">Segurança</span><span class="post_tag">Observabilidade</span></div>
+          </article>
+
+          <article class="post_card" data-tags="Backups Observabilidade Linux">
+            <h4>Backups, rollbacks ensaiados e automação de alertas na sustentação</h4>
+            <div class="post_meta">Pauta planejada · Leitura estimada: 5 min</div>
+            <p>Lições aprendidas sobre rotina de backups verificados, testes mensais de restauração, prevenção de falhas silenciosas e redução de ruído no Alertmanager.</p>
+            <ul>
+              <li>Por que backup sem teste periódico de restauração não dá garantia real.</li>
+              <li>Snapshots e rollback validado em manutenções host a host.</li>
+              <li>Calibração de alertas em Prometheus, Grafana e Alertmanager.</li>
+            </ul>
+            <div><span class="post_tag">Backups</span><span class="post_tag">Observabilidade</span><span class="post_tag">Linux</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer_area">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-12">
+          <div class="footer_top flex-column">
+            <div class="footer_logo"><h4>Rafael Lisboa</h4></div>
+            <p>Conteúdos técnicos publicados de forma anonimizada, sem dados internos ou credenciais.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row footer_bottom justify-content-center">
+        <p class="col-lg-8 col-sm-12 footer-text">Made by Rafael Lisboa with Satner template.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/jquery-3.2.1.min.js"></script>
+  <script src="../js/popper.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.post_card');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tag = btn.getAttribute('data-tag');
+          btns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          cards.forEach(function (c) {
+            var tags = c.getAttribute('data-tags') || '';
+            c.style.display = (tag === 'all' || tags.indexOf(tag) !== -1) ? 'block' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

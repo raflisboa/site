@@ -541,6 +541,41 @@ p,
     transform: none;
   }
 }
+
+/* Cabeçalho mobile no gradiente do tema (Opção 2) */
+@media (max-width: 991.98px) {
+  .header_area .navbar,
+  .header_area.navbar_fixed .main_menu {
+    background: linear-gradient(90deg, #4458dc 0%, #854fee 100%) !important;
+    box-shadow: 0 4px 16px rgba(68, 88, 220, 0.22);
+  }
+  .header_area .navbar .navbar-brand img {
+    filter: brightness(0) invert(1);
+  }
+  .header_area .navbar .navbar-toggler .icon-bar {
+    background: #ffffff !important;
+  }
+  .header_area .navbar .nav .nav-item .nav-link {
+    color: #ffffff !important;
+  }
+  .header_area .navbar .nav .nav-item.active .nav-link,
+  .header_area .navbar .nav .nav-item:hover .nav-link {
+    color: #e6e9ff !important;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+/* Enxuga espaço em branco do banner no mobile */
+@media (max-width: 767.98px) {
+  .home_banner_area {
+    padding-top: 72px;
+  }
+  .home_banner_area .banner_inner {
+    min-height: auto !important;
+    padding: 56px 0 40px !important;
+  }
+}
 </style>
 </head>
 

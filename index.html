@@ -867,6 +867,23 @@ p,
     justify-content: center !important;
   }
 }
+/* Exibe a ilustração principal também no mobile/tablet */
+@media (max-width: 991.98px) {
+  .home_banner_area .home_right_img {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin: 24px auto 0 !important;
+    padding-top: 0 !important;
+  }
+  .home_banner_area .home_right_img img {
+    display: block !important;
+    max-width: 280px !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+}
 </style>
 </head>
 
@@ -915,7 +932,7 @@ p,
               </div>
             </div>
           </div>
-          <div class="col-12 col-lg-5 home_right_img d-none d-lg-block">
+          <div class="col-12 col-lg-5 home_right_img ">
             <img class="img-fluid" src="img/banner/home-right.png" alt="Ilustração de Rafael Lisboa trabalhando ao computador">
           </div>
         </div>

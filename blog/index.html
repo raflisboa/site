@@ -88,8 +88,8 @@
       <div class="row">
         <div class="col-12">
           <div class="main_title text-left">
-            <h2>Blog &amp; Notas Técnicas</h2>
-            <p>Artigos planejados e notas práticas baseados em experiência real, sempre com dados e sistemas anonimizados.</p>
+            <h2>Blog e notas técnicas</h2>
+            <p>Textos em preparação com base no que vivo na prática em infraestrutura, automação e segurança — tudo anonimizado, sem dados internos.</p>
           </div>
           <div class="filter-group" aria-label="Filtrar por tema">
             <button class="filter-btn active" data-tag="all">Todos</button>
@@ -102,49 +102,49 @@
           </div>
 
           <article class="post_card" data-tags="MongoDB Segurança Infraestrutura">
-            <h4>Migração para cluster MongoDB 8 (3 nós) com TLS e TDE em janela curta</h4>
-            <div class="post_meta">Pauta planejada · Leitura estimada: 7 min</div>
-            <p>Como planejei a migração de um banco em produção para um replica set de três nós com criptografia em trânsito (TLS) e em repouso (TDE), reduzindo o tempo de indisponibilidade.</p>
+            <h4>Migração para MongoDB 8 (cluster de 3 nós) com TLS e TDE</h4>
+            <div class="post_meta">Em preparação</div>
+            <p>Como organizei a migração de um banco em produção para um replica set de três nós com criptografia em trânsito (TLS) e em repouso (TDE), encurtando a janela de parada.</p>
             <ul>
-              <li>Pré-requisitos, versionamento e validação de certificados TLS.</li>
-              <li>Estratégia de rollback ensaiado e critérios objetivos para abortar.</li>
-              <li>Checagens pós-cutover e monitoramento de replicação.</li>
+              <li>Pré-requisitos, versionamento e validação dos certificados TLS.</li>
+              <li>Plano de rollback testado e critérios claros para interromper a virada.</li>
+              <li>Checklist pós-migração e monitoramento da replicação.</li>
             </ul>
             <div><span class="post_tag">MongoDB</span><span class="post_tag">Segurança</span><span class="post_tag">Infraestrutura</span></div>
           </article>
 
           <article class="post_card" data-tags="Automação Infraestrutura Segurança">
-            <h4>Substituindo planilhas por um inventário operacional interno</h4>
-            <div class="post_meta">Pauta planejada · Leitura estimada: 6 min</div>
-            <p>Estrutura prática para acompanhar servidores, serviços, contêineres, versões próximas do fim de suporte (EOL), alertas de CVE, vencimento de certificados TLS e onboarding técnico.</p>
+            <h4>Trocando planilhas por um inventário operacional interno</h4>
+            <div class="post_meta">Em preparação</div>
+            <p>Um modelo enxuto para controlar servidores, serviços, contêineres, versões em fim de suporte (EOL), alertas de CVE, vencimento de TLS e onboarding técnico sem depender de planilha.</p>
             <ul>
-              <li>Gargalos comuns de planilhas manuais em ambientes com vários hosts.</li>
-              <li>Modelo mínimo para rastrear serviços, responsáveis e dependências.</li>
-              <li>Alertas antecipados para certificados e pacotes desatualizados.</li>
+              <li>Onde as planilhas manuais costumam falhar quando o número de hosts cresce.</li>
+              <li>Estrutura mínima para mapear serviços, responsáveis e dependências.</li>
+              <li>Alertas antecipados de certificado vencendo e pacotes defasados.</li>
             </ul>
             <div><span class="post_tag">Automação</span><span class="post_tag">Infraestrutura</span><span class="post_tag">Segurança</span></div>
           </article>
 
           <article class="post_card" data-tags="DevSecOps Segurança Observabilidade">
-            <h4>Pipeline DevSecOps na prática: Nuclei, SonarQube, DefectDojo e pentest gray box</h4>
-            <div class="post_meta">Pauta planejada · Leitura estimada: 8 min</div>
-            <p>Integração de análise estática, varredura contínua, centralização de vulnerabilidades e testes gray box em ambientes internos sem travar entregas.</p>
+            <h4>DevSecOps sem travar entrega: Nuclei, SonarQube, DefectDojo e gray box</h4>
+            <div class="post_meta">Em preparação</div>
+            <p>Como juntei análise estática, varredura contínua, triagem centralizada de vulnerabilidades e pentest gray box interno no fluxo de CI/CD.</p>
             <ul>
-              <li>O que bloqueia no CI e o que roda de forma contínua/agendada.</li>
-              <li>Triagem de achados no DefectDojo para reduzir duplicatas.</li>
-              <li>Acompanhamento de métricas no Grafana.</li>
+              <li>O que precisa bloquear o pipeline e o que roda de forma agendada.</li>
+              <li>Como reduzir ruído e duplicatas na triagem dentro do DefectDojo.</li>
+              <li>Quais indicadores fazem sentido acompanhar no Grafana.</li>
             </ul>
             <div><span class="post_tag">DevSecOps</span><span class="post_tag">Segurança</span><span class="post_tag">Observabilidade</span></div>
           </article>
 
           <article class="post_card" data-tags="Backups Observabilidade Linux">
-            <h4>Backups, rollbacks ensaiados e automação de alertas na sustentação</h4>
-            <div class="post_meta">Pauta planejada · Leitura estimada: 5 min</div>
-            <p>Lições aprendidas sobre rotina de backups verificados, testes mensais de restauração, prevenção de falhas silenciosas e redução de ruído no Alertmanager.</p>
+            <h4>Backups, rollback testado e alertas com menos ruído</h4>
+            <div class="post_meta">Em preparação</div>
+            <p>Práticas que adotei na sustentação para validar restaurações todo mês, evitar falhas silenciosas e diminuir alertas desnecessários no Alertmanager.</p>
             <ul>
-              <li>Por que backup sem teste periódico de restauração não dá garantia real.</li>
+              <li>Por que backup sem teste periódico de restauração não garante recuperação.</li>
               <li>Snapshots e rollback validado em manutenções host a host.</li>
-              <li>Calibração de alertas em Prometheus, Grafana e Alertmanager.</li>
+              <li>Ajustes práticos de alertas em Prometheus, Grafana e Alertmanager.</li>
             </ul>
             <div><span class="post_tag">Backups</span><span class="post_tag">Observabilidade</span><span class="post_tag">Linux</span></div>
           </article>
@@ -156,15 +156,35 @@
   <footer class="footer_area">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-12 col-lg-12">
+        <div class="col-lg-12">
           <div class="footer_top flex-column">
-            <div class="footer_logo"><h4>Rafael Lisboa</h4></div>
-            <p>Conteúdos técnicos publicados de forma anonimizada, sem dados internos ou credenciais.</p>
+            <div class="footer_logo">
+              <a href="#">
+              </a>
+              <h4>Onde me encontrar</h4>
+            </div>
+            <div class="footer_social">
+              <a href="https://www.linkedin.com/in/raflisboa/" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+              <a href="https://github.com/raflisboa" aria-label="GitHub"><i class="fa fa-github"></i></a>
+              <a href="https://dev.to/raflisboa" aria-label="DEV Profile">
+                <img src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" alt="Rafael Lisboa's DEV Profile" height="30" width="30"> </a>
+              <a href="https://busca-cv-lattes.cnpq.br/curriculo/1317910056605705" target="_blank" rel="noopener noreferrer" aria-label="Currículo Lattes" title="Currículo Lattes"><i class="fa fa-graduation-cap"></i></a>
+            </div>
+            <p class="col-12 text-center footer-cta" style="text-align: center; width: 100%; margin: 18px auto 12px; font-size: 15px; color: #555555;">
+              Quer um site igual a esse? Entre em contato: <a href="mailto:rafael.lisboa0@gmail.com" style="color: #4458dc; font-weight: 600;">rafael.lisboa0@gmail.com</a>
+            </p>
           </div>
         </div>
       </div>
       <div class="row footer_bottom justify-content-center">
-        <p class="col-lg-8 col-sm-12 footer-text">Made by Rafael Lisboa with Satner template.</p>
+        <p class="col-lg-8 col-sm-12 footer-text">
+          ©
+          <script>
+            document.write(new Date().getFullYear());
+          </script>
+          Rafael Lisboa · Baseado no template Satner da Colorlib.
+          <br> This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" rel="noopener noreferrer">Colorlib</a>
+        </p>
       </div>
     </div>
   </footer>

@@ -765,7 +765,15 @@ p,
     transform: none;
   }
 }
-</style>
+/* Garante centralização real de títulos, subtítulos e carrosséis no eixo da página */
+.about_area .main_title, .features_area .main_title, .testimonial_area .main_title { width: 100%; max-width: 820px; margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
+.features-carousel, .edu-carousel, .cert-carousel { width: 100%; box-sizing: border-box; margin-left: auto; margin-right: auto; }
+.features-carousel .owl-stage, .edu-carousel .owl-stage, .cert-carousel .owl-stage { display: flex; }
+.features-carousel .owl-item, .edu-carousel .owl-item, .cert-carousel .owl-item { display: flex; }
+.features-carousel .item, .edu-carousel .item, .cert-carousel .item { display: flex; width: 100%; }
+.features-carousel .feature_item { width: 100%; padding: 32px 20px !important; }
+.features-carousel .owl-dots, .edu-carousel .owl-dots, .cert-carousel .owl-dots { width: 100%; justify-content: center !important; margin-left: auto !important; margin-right: auto !important; }
+  </style>
 </head>
 
 <body>
@@ -824,8 +832,8 @@ p,
   <!--================ Start About Us Area =================-->
   <section id="sobre" class="about_area section_gap_bottom">
     <div class="container text-left">
-      <div class="row justify-content-start align-items-start">
-        <div class="col-12">
+      <div class="row justify-content-center align-items-start">
+        <div class="col-12 mx-auto text-center">
           <div class="main_title text-center">
             <h2>Quem sou</h2>
             <p>
@@ -843,8 +851,8 @@ p,
   <!--================ Start Features Area =================-->
   <section id="atuacao" class="features_area">
     <div class="container">
-      <div class="row justify-content-start">
-        <div class="col-12 col-lg-8 text-left">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10 mx-auto text-center">
           <div class="main_title text-center">
             <h2>Na prática</h2>
             <p>
@@ -857,7 +865,7 @@ p,
         <div class="item">
           <div class="feature_item">
             <img class="img-fluid" src="img/services/s1.png" alt="">
-            <h4>Automação e CI/CD</h4>
+            <h4>Automação e <span style="white-space: nowrap;">CI/CD</span></h4>
             <p>Pipelines com GitLab Runner para checagens automáticas de código, testes, deploy e atualização de versão de aplicações de software nos ambientes de testes, homologação e produção.</p>
           </div>
         </div>
@@ -896,8 +904,8 @@ p,
   <!--================ Start Testimonial Area =================-->
   <div class="testimonial_area section_gap_bottom">
     <div class="container">
-      <div class="row justify-content-start">
-        <div class="col-12 col-lg-8 text-left">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10 mx-auto text-center">
           <div class="main_title text-center">
             <h2>Formação e Certificações</h2>
           </div>

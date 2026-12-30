@@ -616,6 +616,155 @@ p,
 .about_area .main_title p:last-child {
   margin-bottom: 0 !important;
 }
+
+/* Carrossel de formação acadêmica (.edu-carousel) */
+.edu-carousel {
+  position: relative;
+  padding: 0 52px;
+  margin-bottom: 12px;
+}
+.edu-carousel .owl-stage {
+  display: flex;
+}
+.edu-carousel .owl-item {
+  display: flex;
+}
+.edu-carousel .item {
+  display: flex;
+  width: 100%;
+}
+.edu-carousel .testi_item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+  height: 100%;
+  min-height: 210px;
+  padding: 24px !important;
+  margin-bottom: 0 !important;
+  border-radius: 10px;
+  border: 1px solid #edf0f6;
+  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.04);
+  background: #ffffff;
+}
+.edu-carousel .edu-logo-wrap img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain;
+  display: block;
+}
+.edu-carousel .testi_item .testi_text {
+  flex: 1;
+  min-width: 0;
+}
+.edu-carousel .owl-nav {
+  position: static;
+  margin: 0;
+  pointer-events: none;
+}
+.edu-carousel .owl-nav .owl-prev,
+.edu-carousel .owl-nav .owl-next {
+  position: absolute;
+  top: 44%;
+  transform: translateY(-50%);
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  background: #ffffff !important;
+  color: #4458dc !important;
+  border: 1px solid #dce3ef !important;
+  box-shadow: 0 4px 14px rgba(34, 34, 34, 0.08);
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  margin: 0 !important;
+  outline: none !important;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: all 0.2s ease;
+}
+.edu-carousel .owl-nav .owl-prev {
+  left: 0;
+}
+.edu-carousel .owl-nav .owl-next {
+  right: 0;
+}
+.edu-carousel .owl-nav .owl-prev:hover,
+.edu-carousel .owl-nav .owl-next:hover {
+  background: linear-gradient(90deg, #4458dc 0%, #854fee 100%) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+  box-shadow: 0 6px 18px rgba(68, 88, 220, 0.28);
+}
+.edu-carousel .owl-nav .owl-prev svg,
+.edu-carousel .owl-nav .owl-next svg {
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px;
+  min-height: 18px;
+  display: block;
+}
+.edu-carousel .owl-dots {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 18px !important;
+  text-align: center;
+}
+.edu-carousel .owl-dots .owl-dot {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 3px !important;
+  margin: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer;
+}
+.edu-carousel .owl-dots .owl-dot span {
+  width: 8px !important;
+  height: 8px !important;
+  margin: 0 !important;
+  border-radius: 999px !important;
+  background: #d0d7e2 !important;
+  display: block !important;
+  transition: all 0.25s ease;
+}
+.edu-carousel .owl-dots .owl-dot.active span {
+  width: 22px !important;
+  background: linear-gradient(90deg, #4458dc 0%, #854fee 100%) !important;
+}
+@media (max-width: 767.98px) {
+  .edu-carousel {
+    padding: 0;
+  }
+  .edu-carousel .testi_item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+  .edu-carousel .owl-nav {
+    display: flex !important;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 14px;
+  }
+  .edu-carousel .owl-nav .owl-prev,
+  .edu-carousel .owl-nav .owl-next {
+    position: static;
+    transform: none;
+  }
+}
 </style>
 </head>
 
@@ -754,8 +903,8 @@ p,
           </div>
         </div>
       </div>
-      <div class="row edu-grid">
-        <div class="col-12 col-md-6 mb-4 d-flex">
+      <div class="owl-carousel owl-theme edu-carousel">
+        <div class="item">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
@@ -773,7 +922,7 @@ p,
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 mb-4 d-flex">
+        <div class="item">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
@@ -790,7 +939,7 @@ p,
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 mb-4 d-flex">
+        <div class="item">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
@@ -808,7 +957,7 @@ p,
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 mb-4 d-flex">
+        <div class="item">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
@@ -826,7 +975,7 @@ p,
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 mb-4 d-flex">
+        <div class="item">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
@@ -844,7 +993,7 @@ p,
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 mb-4 d-flex">
+        <div class="item">
           <div class="testi_item w-100 h-100" style="margin-bottom:0;padding:24px;">
             <div class="row align-items-start">
               <div class="col-12 col-sm-4 text-center mb-3 mb-sm-0">
@@ -1198,7 +1347,27 @@ p,
           }
         });
       }
-      if ($('.cert-carousel').length && $.fn.owlCarousel) {
+      if ($('.edu-carousel').length && $.fn.owlCarousel) {
+      $('.edu-carousel').owlCarousel({
+        loop: true,
+        margin: 20,
+        nav: true,
+        dots: true,
+        slideBy: 1,
+        autoplay: true,
+        autoplayTimeout: 6000,
+        autoplayHoverPause: true,
+        navText: [
+          '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>',
+          '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>'
+        ],
+        responsive: {
+          0: { items: 1 },
+          992: { items: 2 }
+        }
+      });
+    }
+    if ($('.cert-carousel').length && $.fn.owlCarousel) {
         $('.cert-carousel').owlCarousel({
           loop: true,
           margin: 16,

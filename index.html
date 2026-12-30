@@ -907,7 +907,13 @@ p,
     margin-top: 0 !important;
   }
 }
-</style>
+/* Compensa a altura do cabeçalho fixo na rolagem por âncoras */
+section[id],
+#sobre,
+#atuacao {
+  scroll-margin-top: 84px;
+}
+  </style>
 </head>
 
 <body>
@@ -928,7 +934,6 @@ p,
           <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
             <ul class="nav navbar-nav menu_nav justify-content-end">
               <li class="nav-item active"><a class="nav-link" href="index.html">Início</a></li>
-              <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
               <li class="nav-item"><a class="nav-link" href="#atuacao">Atuação</a></li>
               <!-- <li class="nav-item"><a class="nav-link" href="blog/index.html">Blog</a></li> -->
               <li class="nav-item"><a class="nav-link" href="https://raflisboa.github.io/cv/">Currículo</a></li>
